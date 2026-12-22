@@ -62,7 +62,7 @@
         var el = $$('.plan')[i], bo = st.c === 'bo', v = bo ? p.bs[st.k] : [p.us[st.k]];
         $('.monto', el).innerHTML = (bo ? 'Bs ' : 'USD ') + miles(v[0]) + ' <small>' + P.per[st.k] + '</small>';
         $('.antes', el).innerHTML = bo ? 'Precio normal: <s>Bs ' + miles(v[1]) + '</s>. Ahorra Bs ' + miles(v[1] - v[0]) + '.' : '';
-        $('.bt', el).href = 'https://wa.me/' + P.wa + '?text=' + encodeURIComponent('Hola, quiero la licencia ' + P.nom[st.k] + ' ' + p.n + ' de VeriKlesia' + (bo ? ' con ' + P.etapa : ' (escribo desde fuera de Bolivia)'));
+        $('.bt', el).href = 'https://wa.me/' + P.wa + '?text=' + encodeURIComponent('Hola, vengo de la página. Quiero la licencia ' + P.nom[st.k] + ' ' + p.n + ' de VeriKlesia' + (bo ? ' con ' + P.etapa : ' (escribo desde fuera de Bolivia)'));
       });
       $('#nota-plan').textContent = P.nota[st.k] + (st.c === 'bo' ? '' : ' Le enviamos por WhatsApp las formas de pago internacionales.');
       $('#promo').hidden = st.c !== 'bo';
@@ -70,5 +70,30 @@
     };
     $$('.conm button').forEach(function (b) { b.addEventListener('click', function () { if (b.dataset.k) st.k = b.dataset.k; else st.c = b.dataset.c; pinta(); }); });
     pinta();
+  }
+
+  // Asistente: responde lo más común en la página; a WhatsApp solo llega quien quiere hablar
+  var as = $('#asistente');
+  if (as) {
+    var D = JSON.parse($('#asis-d').textContent), cuerpo = $('.asis-c', as), volver = $('.asis-v', as), ir = $('footer .bt', as), ruta = [], quien;
+    var boton = function (k) { return '<button type="button" data-t="' + k + '">' + D.t[k].q + '</button>'; };
+    var pon = function () {
+      var k = ruta[ruta.length - 1], t = D.t[k];
+      cuerpo.innerHTML = t
+        ? '<h2>' + t.q + '</h2><div class="asis-r">' + t.r + '</div>' + t.enl.map(function (e) { return '<a class="asis-e" href="' + e[1] + '">' + e[0] + '</a>'; }).join('') + (t.sub.length ? (t.enl.length || k !== 'tengo' ? '<p class="asis-m">También le puede servir</p>' : '') + '<div class="asis-o">' + t.sub.map(boton).join('') + '</div>' : '')
+        : '<div class="asis-o">' + D.ini.map(boton).join('') + '</div>';
+      volver.hidden = !t; cuerpo.scrollTop = 0;
+      ir.href = 'https://wa.me/' + D.wa + '?text=' + encodeURIComponent('Hola, vengo de la página. ' + (t ? t.msg : 'Quiero información de VeriKlesia.'));
+    };
+    var abre = function (k) { ruta = D.t[k] ? [k] : []; pon(); as.hidden = false; document.body.classList.add('con-asis'); cuerpo.focus({ preventScroll: true }); };
+    var cierra = function () { as.hidden = true; document.body.classList.remove('con-asis'); if (quien) quien.focus({ preventScroll: true }); if (location.hash.indexOf('#asistente') === 0) history.replaceState(null, '', location.pathname + location.search); };
+    $$('[data-asis]').forEach(function (a) { a.addEventListener('click', function (e) { e.preventDefault(); quien = a; abre(); }); });
+    as.addEventListener('click', function (e) { var b = e.target.closest('[data-t]'); if (b) { ruta.push(b.dataset.t); pon(); cuerpo.focus({ preventScroll: true }); } });
+    volver.addEventListener('click', function () { ruta.pop(); pon(); cuerpo.focus({ preventScroll: true }); });
+    $('.asis-x', as).addEventListener('click', cierra);
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && !as.hidden) cierra(); });
+    // rcolques.github.io/#asistente lo abre solo; #asistente-precios abre ese tema
+    var h = function () { if (location.hash.indexOf('#asistente') === 0) abre(location.hash.slice(11)); };
+    h(); window.addEventListener('hashchange', h);
   }
 })();
