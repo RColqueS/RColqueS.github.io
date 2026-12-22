@@ -7,6 +7,12 @@
   function cerrar(x) { subs.forEach(function (d) { if (d !== x) d.open = false; }); }
   subs.forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) cerrar(d); }); });
   document.addEventListener('click', function (e) { if (!e.target.closest('.nav details')) cerrar(); });
+  // En computadora, el submenú se abre al pasar el mouse
+  if (matchMedia('(hover:hover) and (min-width:1061px)').matches) subs.forEach(function (d) {
+    d.addEventListener('mouseenter', function () { d.open = true; });
+    d.addEventListener('mouseleave', function () { d.open = false; });
+    $('summary', d).addEventListener('click', function (e) { if (e.detail) e.preventDefault(); });
+  });
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
     var d = subs.filter(function (x) { return x.open; })[0];
