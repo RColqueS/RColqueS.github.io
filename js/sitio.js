@@ -21,14 +21,18 @@
   if (document.body.dataset.p === 'index' && viejos[location.hash.slice(1)]) location.replace(viejos[location.hash.slice(1)] + '.html');
 
   // Certificado de la portada
-  var ig = $('#ig'), tipo = $('#tipo');
+  var ig = $('#ig'), tipo = $('#tipo'), papel = $('.papel');
   if (ig) {
+    var hojas = $$('.hoja', papel);
+    var escala = function () { hojas.forEach(function (h) { h.style.setProperty('--e', papel.clientWidth / (h.dataset.acostado ? 1056 : 816)); }); };
     var cambia = function () {
-      $('#c-ig').textContent = ig.value.trim() || 'Iglesia Evangélica Emanuel';
-      $$('[data-ig]').forEach(function (n) { n.textContent = ig.value.trim() || 'Iglesia Evangélica Emanuel'; });
-      $$('.cert [data-t]').forEach(function (n) { n.hidden = n.dataset.t !== tipo.value; });
+      var n = ig.value.trim() || 'Iglesia Evangélica Emanuel';
+      $$('[data-ig]', papel).forEach(function (x) { x.textContent = n; });
+      $$('[data-se]', papel).forEach(function (x) { x.textContent = n.toUpperCase().slice(0, 44); });
+      hojas.forEach(function (h) { h.hidden = h.dataset.t !== tipo.value; if (!h.hidden) papel.classList.toggle('acostado', !!h.dataset.acostado); });
+      escala();
     };
-    ig.addEventListener('input', cambia); tipo.addEventListener('change', cambia); cambia();
+    ig.addEventListener('input', cambia); tipo.addEventListener('change', cambia); window.addEventListener('resize', escala); cambia();
   }
 
   // Verificar un certificado
