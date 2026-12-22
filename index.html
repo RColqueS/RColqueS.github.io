@@ -63,16 +63,16 @@ nav .links a{text-decoration:none;opacity:.85;font-weight:500}nav .links a:hover
   <div class="wrap">
     <nav aria-label="Principal">
       <a class="brand" href="#inicio"><img src="img/icon.png" alt=""><span>Veri<b>Klesia</b></span></a>
-      <div class="links"><a href="#funciones">Funciones</a><a href="#seguridad">Seguridad</a><a href="#empezar">Cómo empezar</a><a href="#novedades">Novedades</a><a href="#precios">Precios</a><a href="#preguntas">Preguntas</a><a href="verificar.html">Verificar</a></div>
-      <a class="btn btn-o" href="https://wa.me/59167867860?text=Hola%2C%20quiero%20probar%20VeriKlesia">Probar gratis</a>
+      <div class="links"><a href="#funciones">Funciones</a><a href="#seguridad">Seguridad</a><a href="#descargar">Descargar</a><a href="#empezar">Cómo empezar</a><a href="#novedades">Novedades</a><a href="#precios">Precios</a><a href="#preguntas">Preguntas</a><a href="verificar.html">Verificar</a></div>
+      <a class="btn btn-o" href="#descargar">Probar gratis</a>
     </nav>
     <div class="hgrid" id="inicio">
       <div>
         <h1>Los certificados de su iglesia, listos en un minuto</h1>
         <p>Bautismo, matrimonio, membresía, discipulado y más, con el logo, el sello y las firmas de su iglesia. En la computadora y en el celular, aunque no haya internet.</p>
         <div class="cta">
-          <a class="btn btn-o" href="https://wa.me/59167867860?text=Hola%2C%20quiero%20la%20demo%20gratis%20de%20VeriKlesia">Pedir la demo gratis</a>
-          <a class="btn btn-g" href="#funciones">Ver cómo funciona</a>
+          <a class="btn btn-o" href="https://github.com/RColqueS/rcolques.github.io/releases/download/v1.2.0/VeriKlesia-1.2.0.exe">Descargar para computadora</a>
+          <a class="btn btn-g" href="https://github.com/RColqueS/rcolques.github.io/releases/download/v1.2.0/VeriKlesia-1.2.0.apk">Descargar para celular</a>
         </div>
         <ul class="ticks"><li>15 certificados de prueba sin costo</li><li>Hecho en Bolivia</li><li>Soporte por WhatsApp</li></ul>
       </div>
@@ -161,6 +161,27 @@ nav .links a{text-decoration:none;opacity:.85;font-weight:500}nav .links a:hover
 </section>
 
 <style>
+.dl{background:var(--soft)}
+.dgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px;margin-top:30px}
+.d{padding:26px;border-radius:18px;background:var(--bg);border:2px solid var(--line);display:flex;flex-direction:column;gap:12px}
+.d h3{font-size:21px}
+.d p{margin:0;color:var(--mute);font-size:15.5px}
+.d .btn{margin-top:auto;justify-content:center}
+.dnote{color:var(--mute);font-size:15px;margin:20px 0 0}
+</style>
+<section class="dl band" id="descargar">
+  <div class="wrap">
+    <h2>Descargue VeriKlesia 1.2.0</h2>
+    <p class="lead">Instálelo hoy y emita hasta 15 certificados de prueba, sin costo y sin licencia.</p>
+    <div class="dgrid">
+      <div class="d"><h3>Computadora</h3><p>Windows 10 u 11 · 111 MB</p><p>Abra el archivo descargado. Si Windows muestra un aviso azul, pulse “Más información” y luego “Ejecutar de todas formas”.</p><a class="btn btn-o" href="https://github.com/RColqueS/rcolques.github.io/releases/download/v1.2.0/VeriKlesia-1.2.0.exe">Descargar para computadora</a></div>
+      <div class="d"><h3>Celular</h3><p>Android 8 o superior · 6,5 MB</p><p>Abra el archivo descargado. Si el teléfono lo pide, permita instalar aplicaciones desde su navegador.</p><a class="btn btn-o" href="https://github.com/RColqueS/rcolques.github.io/releases/download/v1.2.0/VeriKlesia-1.2.0.apk">Descargar para celular</a></div>
+    </div>
+    <p class="dnote">Descargue solo desde esta página. ¿Necesita ayuda para instalarlo? <a href="https://wa.me/59167867860?text=Hola%2C%20necesito%20ayuda%20para%20instalar%20VeriKlesia">Escríbanos por WhatsApp</a>.</p>
+  </div>
+</section>
+
+<style>
 .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:18px;margin-top:30px;padding:0;list-style:none;counter-reset:s}
 .steps li{counter-increment:s;padding:24px;border-radius:16px;border:2px solid var(--line)}
 .steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--or);color:#fff;font-weight:800;font-size:20px;margin-bottom:14px}
@@ -237,9 +258,10 @@ footer a{color:inherit}
 <section class="closing band">
   <div class="wrap">
     <h2>¿Listo para ordenar la secretaría de su iglesia?</h2>
-    <p>Escríbanos y le enviamos la demo gratis con 15 certificados de prueba. Le ayudamos a instalarla.</p>
+    <p>Descárguelo y pruébelo gratis con 15 certificados. Si lo necesita, le ayudamos a instalarlo.</p>
     <div class="cta">
-      <a class="btn btn-o" href="https://wa.me/59167867860?text=Hola%2C%20quiero%20la%20demo%20gratis%20de%20VeriKlesia">WhatsApp +591 67867860</a>
+      <a class="btn btn-o" href="#descargar">Descargar gratis</a>
+      <a class="btn btn-g" href="https://wa.me/59167867860?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20VeriKlesia">WhatsApp +591 67867860</a>
       <a class="btn btn-g" href="mailto:rc.software.bo@gmail.com">rc.software.bo@gmail.com</a>
     </div>
     <p class="verse">“Hágase todo decentemente y con orden” · 1 Corintios 14:40</p>
@@ -281,7 +303,7 @@ footer a{color:inherit}
     ['Usuarios y permisos', 'Cada persona entra con su usuario y solo ve lo que su rol permite. Todo queda registrado.']
   ];
   const steps = [
-    ['Pida la demo', 'Escríbanos por WhatsApp y le enviamos el instalador para PC o celular.'],
+    ['Descargue e instale', 'Baje VeriKlesia para su computadora o su celular. Si necesita ayuda, escríbanos por WhatsApp.'],
     ['Pruébela con su iglesia', 'Cargue sus datos y emita hasta 15 certificados de prueba, sin costo.'],
     ['Active su licencia', 'Elija su plan, envíe su solicitud desde el programa y la activamos en cuanto la recibimos.']
   ];
@@ -303,7 +325,7 @@ footer a{color:inherit}
   };
   const cnote = { bo: ' Pago en bolivianos.', int: ' Precios en dólares para iglesias fuera de Bolivia; le enviamos las formas de pago internacionales por WhatsApp.' };
   const faq = [
-    ['¿Puedo probarlo antes de comprar?', 'Sí. Le enviamos la demo gratis con 15 certificados de prueba para que la use con los datos de su iglesia.'],
+    ['¿Puedo probarlo antes de comprar?', 'Sí. Descárguelo gratis en esta página y emita hasta 15 certificados de prueba con los datos de su iglesia.'],
     ['¿Necesito internet?', 'No para emitir certificados. Solo hace falta para activar la licencia y para guardar las copias en Google Drive.'],
     ['¿Dónde quedan los datos de mi iglesia?', 'En su propio equipo y en el Google Drive de su iglesia, con copias cifradas. Para la verificación en línea, RC SOFTWARE solo recibe el código, el tipo, el número, las iniciales del titular y la fecha de emisión de cada certificado.'],
     ['¿Cómo se comprueba que un certificado es auténtico?', 'Escaneando su código QR con cualquier celular, o ingresando su código en rcolques.github.io/verificar. El resultado es VÁLIDO, ANULADO o NO ENCONTRADO.'],
