@@ -3,48 +3,41 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Verificar un certificado · VeriKlesia</title>
+<title>Verificar un certificado | VeriKlesia</title>
 <meta name="description" content="Compruebe si un certificado emitido con VeriKlesia es válido, ingresando su código de verificación.">
+<meta name="theme-color" content="#14245e">
+<link rel="canonical" href="https://rcolques.github.io/verificar.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://rcolques.github.io/verificar.html">
+<meta property="og:title" content="Verificar un certificado">
+<meta property="og:description" content="Compruebe si un certificado emitido con VeriKlesia es válido, ingresando su código de verificación.">
+<meta property="og:image" content="https://rcolques.github.io/img/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:locale" content="es_BO"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="img/icon.png">
-<style>
-:root{color-scheme:light dark;--bg:light-dark(#eef2fb,#0c1330);--card:light-dark(#fff,#111b42);--ink:light-dark(#141a2e,#eef1fa);--mute:light-dark(#4b5571,#b3bcd8);--line:light-dark(#cfd6e6,#25336b)}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,"Segoe UI",Arial,sans-serif}
-.w{max-width:560px;margin:0 auto;padding:28px 16px}
-a.b{display:flex;align-items:center;gap:10px;font-weight:800;font-size:22px;color:inherit;text-decoration:none;margin-bottom:18px}a.b img{width:40px;height:40px;border-radius:10px}a.b span{color:#d97706}
-.c{background:var(--card);border-radius:18px;padding:24px;box-shadow:0 12px 32px rgba(20,36,94,.14)}
-h1{font-size:26px;margin:0 0 6px}p{color:var(--mute);margin:0 0 16px}
-label{display:block;font-weight:600;margin-bottom:8px}.f{display:flex;gap:8px}
-input{flex:1;min-width:0;font-size:18px;padding:13px;border:2px solid var(--line);border-radius:12px;background:transparent;color:inherit;text-transform:uppercase;letter-spacing:.1em}
-button{font-family:inherit;font-weight:700;font-size:16px;border:0;border-radius:12px;background:#1e3a8a;color:#fff;padding:0 20px;cursor:pointer}button:hover{background:#14245e}
-input:focus-visible,button:focus-visible{outline:3px solid #fbbf24;outline-offset:2px}
-ol{color:var(--mute);padding-left:20px;margin:18px 0 0}ol li{margin:6px 0}
-.n{font-size:13px;color:var(--mute);margin-top:18px}
-</style>
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/estilo.css">
 </head>
-<body>
-<div class="w">
-  <a class="b" href="index.html"><img src="img/icon.png" alt=""><div>Veri<span>Klesia</span></div></a>
-  <div class="c">
-    <h1>Verificar un certificado</h1>
-    <p>Compruebe si un certificado emitido por una iglesia con VeriKlesia es auténtico.</p>
-    <form id="f">
-      <label for="v">Código de verificación</label>
-      <div class="f"><input id="v" name="v" placeholder="Ej.: 7C2D9A41B0" maxlength="16" autocomplete="off" required><button>Verificar</button></div>
-    </form>
-    <ol>
-      <li>El código está impreso debajo del código QR del certificado.</li>
-      <li>También puede escanear el QR con la cámara del celular: abre la verificación directamente.</li>
-      <li>El resultado será <b>válido</b>, <b>anulado</b> o <b>no encontrado</b>, con datos mínimos para comparar con el papel.</li>
-    </ol>
-  </div>
-  <p class="n">Por privacidad, la verificación muestra solo la iglesia, el tipo de documento, el número, las iniciales del titular y la fecha de emisión. Los certificados son de carácter religioso y no reemplazan los del Registro Cívico (SERECI). ¿Dudas? WhatsApp +591 67867860.</p>
-</div>
-<script>
-document.getElementById('f').addEventListener('submit', function (e) {
-  e.preventDefault();
-  var c = document.getElementById('v').value.toUpperCase().replace(/[^0-9A-F]/g, '');
-  if (c) location.href = 'https://script.google.com/macros/s/AKfycbw0xzjIvJA7RTRucU-79ixQejM3PsBXvuZYmYMT6F_NVlew2LMOV9aRfA30Lqoi0K02Qg/exec?v=' + encodeURIComponent(c);
-});
-</script>
+<body data-p="verificar">
+<a class="salto" href="#contenido">Ir al contenido</a>
+<div class="aviso">Precio de Iglesia Fundadora hasta el 31 de marzo de 2027. <a href="precios.html">Ver precios</a></div>
+<header class="cab"><div class="ancho">
+<a class="marca" href="index.html"><img src="img/icon.png" alt="" width="42" height="42"><span>Veri<b>Klesia</b></span></a>
+<nav class="nav" id="nav" aria-label="Principal"><details class="aqui"><summary>Producto</summary><div class="sub"><a href="funciones.html"><strong>Funciones</strong>Todo lo que hace en su secretaría</a><a href="certificados.html"><strong>Certificados</strong>Los 12 tipos, con ejemplos</a><a href="seguridad.html"><strong>Seguridad</strong>Dónde están sus datos y cómo se cuidan</a><a href="verificar.html"><strong>Verificación con QR</strong>Compruebe si un certificado es auténtico</a><a href="novedades.html"><strong>Novedades</strong>Lo que trae cada versión</a><a href="video.html"><strong>Video</strong>Mírelo funcionando en 30 segundos</a></div></details><details class=""><summary>Para su iglesia</summary><div class="sub"><a href="iglesias.html#local"><strong>Iglesia local</strong>Una secretaría, un registro ordenado</a><a href="iglesias.html#anexos"><strong>Iglesias con anexos</strong>30 % de descuento desde el segundo</a><a href="iglesias.html#denominaciones"><strong>Denominaciones</strong>20 % de descuento desde 5 licencias</a><a href="iglesias.html#exterior"><strong>Fuera de Bolivia</strong>Precios en dólares y soporte a distancia</a></div></details><a href="precios.html">Precios</a><details class="der"><summary>Ayuda</summary><div class="sub"><a href="ayuda.html"><strong>Centro de ayuda</strong>Empiece por aquí</a><a href="ayuda-computadora.html"><strong>Instalar en la computadora</strong>Windows 10 u 11</a><a href="ayuda-celular.html"><strong>Instalar en el celular</strong>Android 8 o superior</a><a href="ayuda-licencia.html"><strong>Activar la licencia</strong>Pedirla y ponerla</a><a href="ayuda-copias.html"><strong>Copias de seguridad</strong>Archivo, USB y Google Drive</a><a href="ayuda-imprimir.html"><strong>Imprimir sin cortes</strong>Papel, escala y márgenes</a><a href="preguntas.html"><strong>Preguntas frecuentes</strong>Respuestas cortas</a><a href="consejos.html"><strong>Consejos de secretaría</strong>Ideas para llevar mejor los registros</a><a href="contacto.html"><strong>Contacto</strong>WhatsApp y correo</a></div></details></nav>
+<a class="bt bt-1" href="descargar.html">Descargar gratis</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav"><i></i>Menú</button>
+</div></header>
+<main id="contenido">
+<section class="tope"><div class="ancho"><nav class="migas" aria-label="Ruta"><a href="index.html">Inicio</a><span>/</span>Producto</nav><h1>Verificar un certificado</h1><p class="guia">Compruebe si un certificado emitido por una iglesia con VeriKlesia es auténtico.</p><div class="caja" style="margin-top:30px"><form data-verificar="https://script.google.com/macros/s/AKfycbw0xzjIvJA7RTRucU-79ixQejM3PsBXvuZYmYMT6F_NVlew2LMOV9aRfA30Lqoi0K02Qg/exec?v="><label for="cod">Código de verificación</label><div class="junto"><input class="campo" id="cod" name="v" placeholder="Ej.: 7C2D9A41B0" maxlength="16" autocomplete="off" aria-describedby="cod-a"><button class="bt bt-2">Verificar</button></div><p class="error" role="alert" hidden>Escriba el código completo: son números y letras de la A a la F.</p><p id="cod-a">Está impreso debajo del código QR del certificado.</p></form></div></div></section><section class="franja "><div class="ancho"><h2>Qué significa el resultado</h2><p class="guia">También puede escanear el código QR con la cámara del celular: abre la verificación directamente.</p><div class="tres"><figure><img src="img/v-valido.webp" alt="Resultado: certificado válido" width="640" height="1158" loading="lazy" decoding="async"><figcaption><b>Válido.</b> Compare los datos de la pantalla con el papel.</figcaption></figure><figure><img src="img/v-anulado.webp" alt="Resultado: certificado anulado" width="640" height="1158" loading="lazy" decoding="async"><figcaption><b>Anulado.</b> La iglesia lo dejó sin efecto.</figcaption></figure><figure><img src="img/v-noencontrado.webp" alt="Resultado: no encontrado" width="640" height="1158" loading="lazy" decoding="async"><figcaption><b>No encontrado.</b> Revise el código o consulte a la iglesia.</figcaption></figure></div>
+<p style="margin-top:36px;max-width:76ch">Por privacidad se muestran solo la iglesia, el tipo de documento, el número, las iniciales del titular y la fecha de emisión. Son documentos religiosos y no reemplazan los del Registro Cívico (SERECI).</p></div></section>
+</main>
+<footer class="pie"><div class="ancho">
+<div class="cols"><div><a class="marca" href="index.html"><img src="img/icon.png" alt="" width="42" height="42"><span>Veri<b>Klesia</b></span></a>
+<p>Certificados y registros para iglesias. Hecho en Bolivia por RC SOFTWARE.</p>
+<p class="versiculo">“Hágase todo decentemente y con orden”<br>1 Corintios 14:40</p></div>
+<div><strong>Producto</strong><a href="funciones.html">Funciones</a><a href="certificados.html">Certificados</a><a href="seguridad.html">Seguridad</a><a href="verificar.html">Verificación con QR</a><a href="novedades.html">Novedades</a><a href="video.html">Video</a></div><div><strong>Para su iglesia</strong><a href="iglesias.html#local">Iglesia local</a><a href="iglesias.html#anexos">Iglesias con anexos</a><a href="iglesias.html#denominaciones">Denominaciones</a><a href="iglesias.html#exterior">Fuera de Bolivia</a></div><div><strong>Ayuda</strong><a href="ayuda.html">Centro de ayuda</a><a href="ayuda-computadora.html">Instalar en la computadora</a><a href="ayuda-celular.html">Instalar en el celular</a><a href="ayuda-licencia.html">Activar la licencia</a><a href="ayuda-copias.html">Copias de seguridad</a><a href="ayuda-imprimir.html">Imprimir sin cortes</a><a href="preguntas.html">Preguntas frecuentes</a><a href="consejos.html">Consejos de secretaría</a><a href="contacto.html">Contacto</a></div>
+<div><strong>Contacto</strong><a href="https://wa.me/59167867860?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20VeriKlesia">WhatsApp +591 67867860</a><a href="mailto:rc.software.bo@gmail.com">rc.software.bo@gmail.com</a><a href="https://www.facebook.com/veriklesia">Facebook</a><a href="precios.html">Precios</a><a href="descargar.html">Descargar</a></div></div>
+<div class="fin"><span>© 2026 RC SOFTWARE. Los certificados son documentos religiosos y no reemplazan los del SERECI.</span><a href="privacidad.html">Política de privacidad</a></div>
+</div></footer>
+<a class="wa" href="https://wa.me/59167867860?text=Hola%2C%20quiero%20informaci%C3%B3n%20de%20VeriKlesia" aria-label="Escríbanos por WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.5-.3z"/></svg></a>
+<script src="js/sitio.js"></script>
 </body>
 </html>
