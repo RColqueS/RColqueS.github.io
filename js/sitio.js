@@ -3,18 +3,16 @@
   var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
 
   // Menú
-  var nav = $('.nav'), menu = $('.menu'), subs = $$('.nav details');
+  var subs = $$('.nav details');
   function cerrar(x) { subs.forEach(function (d) { if (d !== x) d.open = false; }); }
-  function movil(abre) { nav.classList.toggle('abre', abre); menu.setAttribute('aria-expanded', String(abre)); if (!abre) cerrar(); }
-  if (menu) menu.addEventListener('click', function () { movil(!nav.classList.contains('abre')); });
   subs.forEach(function (d) { d.addEventListener('toggle', function () { if (d.open) cerrar(d); }); });
-  document.addEventListener('click', function (e) { if (!e.target.closest('.cab')) movil(false); else if (!e.target.closest('.nav details')) cerrar(); });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.nav details')) cerrar(); });
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') return;
     var d = subs.filter(function (x) { return x.open; })[0];
-    if (d) { d.open = false; $('summary', d).focus(); } else if (nav.classList.contains('abre')) { movil(false); menu.focus(); }
+    if (d) { d.open = false; $('summary', d).focus(); }
   });
-  $$('.sub a').forEach(function (a) { a.addEventListener('click', function () { movil(false); }); });
+  $$('.sub a').forEach(function (a) { a.addEventListener('click', function () { cerrar(); }); });
 
   // Enlaces de la página anterior (index.html#precios, etc.)
   var viejos = { funciones: 'funciones', seguridad: 'seguridad', descargar: 'descargar', empezar: 'ayuda', novedades: 'novedades', precios: 'precios', preguntas: 'preguntas' };
