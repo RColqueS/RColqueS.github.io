@@ -1,0 +1,94 @@
+/* VeriKlesia — Estilos de certificados (pantalla e impresión) · © Ekkonex RC */
+.cert{position:relative;background:#fff;color:#1f2937;box-sizing:border-box;overflow:hidden;font-family:var(--cf);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.cert *{box-sizing:border-box}
+.cert .c-frame{position:absolute;inset:7mm;display:flex}
+.cert .c-inner{flex:1;display:flex;flex-direction:column;padding:7mm 9mm 5mm;position:relative;z-index:1;min-height:0}
+/* Bordes */
+.cert.border-doble .c-frame{border:3.2px solid #111;outline:1.2px solid #111;outline-offset:-6px}
+.cert.border-simple .c-frame{border:1.5px solid var(--c1)}
+.cert.border-moderno .c-frame{border:1px solid color-mix(in srgb,var(--c1) 40%,#fff);background:
+  linear-gradient(var(--c1),var(--c1)) top left/22mm 2.4mm no-repeat,linear-gradient(var(--c1),var(--c1)) top left/2.4mm 22mm no-repeat,
+  linear-gradient(var(--c2),var(--c2)) bottom right/22mm 2.4mm no-repeat,linear-gradient(var(--c2),var(--c2)) bottom right/2.4mm 22mm no-repeat}
+.cert.border-ornamental .c-frame{border:5px double var(--c2);box-shadow:inset 0 0 0 3mm #fff,inset 0 0 0 calc(3mm + 1.5px) var(--c1)}
+.cert.border-ornamental .c-frame::before,.cert.border-ornamental .c-frame::after{content:"";position:absolute;width:14mm;height:14mm;border:2px solid var(--c2);opacity:.8}
+.cert.border-ornamental .c-frame::before{top:5mm;left:5mm;border-right:0;border-bottom:0}.cert.border-ornamental .c-frame::after{bottom:5mm;right:5mm;border-left:0;border-top:0}
+.cert.border-ninguno .c-frame{border:0}
+/* Marca de agua */
+.cert .c-wm{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:0;pointer-events:none}
+.cert .c-wm img{width:62%;max-height:62%;object-fit:contain;filter:grayscale(.2)}
+.cert .c-demo{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:5;pointer-events:none;font:800 34pt Inter,Arial;color:rgba(220,38,38,.17);transform:rotate(-32deg);letter-spacing:4px;text-align:center}
+.cert .c-demo.annul{color:rgba(220,38,38,.35);font-size:70pt}
+/* Encabezado */
+.cert .c-head,.cert .d-top{display:flex;align-items:center;gap:4mm}
+.cert .c-logo{width:24mm;height:24mm;object-fit:contain;flex:none}
+.cert .c-logo-ph{display:flex;align-items:center;justify-content:center;color:var(--c1);border:1.5px solid color-mix(in srgb,var(--c1) 35%,#fff);border-radius:50%}
+.cert .c-logo-ph svg{width:12mm;height:12mm}
+.cert .c-logo-empty{visibility:hidden}
+.cert .c-head-txt{flex:1;text-align:center}
+.cert .c-church{font:700 13.5pt Inter,Arial,sans-serif;text-transform:uppercase;color:#111;letter-spacing:.3px}
+.cert .c-sub{font:500 9.5pt Inter,Arial,sans-serif;color:#374151}
+.cert .c-sub.small{font-size:8.5pt;color:#4b5563}
+.cert .c-serial{display:flex;justify-content:flex-end;align-items:baseline;gap:4mm;font:600 9pt Inter,Arial;color:#b91c1c;margin-top:1mm}
+.cert .c-serial b{font:700 13pt Inter,Arial;color:#111}
+.cert .c-title{font-family:'Cinzel',Georgia,serif;font-weight:700;font-size:25pt;text-align:center;color:var(--c1);letter-spacing:1.5px;margin:2mm 0 0;line-height:1.1;
+  -webkit-text-stroke:.4px color-mix(in srgb,var(--c1) 60%,#000);text-shadow:1.5px 1.5px 0 color-mix(in srgb,var(--c1) 22%,#fff)}
+.cert .c-subtitle{text-align:center;font-style:italic;font-size:12pt;color:#374151;margin-top:1mm}
+/* Cuerpo tipo acta (líneas) */
+.cert .acta-body{flex:1;display:flex;flex-direction:column;justify-content:space-evenly;font-size:11pt;margin:3mm 0 2mm;min-height:0}
+.cert .c-row{display:flex;align-items:flex-end;gap:3mm;flex-wrap:nowrap}
+.cert .c-fld{display:flex;align-items:flex-end;gap:2mm;min-width:0}
+.cert .c-lbl{white-space:nowrap;font-weight:600;font-family:Inter,Arial,sans-serif;font-size:9.6pt;padding-bottom:1.3mm;color:#111}
+.cert .c-cell{flex:1;min-width:0;display:flex;flex-direction:column}
+.cert .c-cells{flex:1;display:flex;gap:2mm}
+.cert .c-line{border-bottom:1px solid #222;min-height:6.2mm;padding:0 1mm .5mm;text-align:center;font-weight:600;font-size:11pt;line-height:1.25;overflow:hidden;text-overflow:ellipsis}
+.cert .c-fld.big .c-line{font-size:13pt;font-weight:700;text-transform:uppercase;letter-spacing:.3px}
+.cert .c-fld.ta .c-line{white-space:normal;font-style:italic;font-weight:500;font-size:10pt}
+.cert .c-words{display:block;font-size:9pt;font-weight:600;text-decoration:underline}
+.cert .c-cap{font:500 8pt Inter,Arial;text-align:center;color:#374151;margin-top:.6mm}
+.cert .c-static{font:500 9.8pt Inter,Arial;color:#111;padding-bottom:1.3mm;white-space:nowrap}
+.cert .c-static.b{font-weight:700;font-size:10.5pt}
+.cert .c-row:has(> .c-static:only-child) .c-static{white-space:normal}
+.cert .c-table{width:100%;border-collapse:collapse;font:600 8.5pt Inter,Arial;margin:1mm 0 2mm}
+.cert .c-table th,.cert .c-table td{border:1px solid #333;padding:1.4mm 2mm;text-align:center}
+.cert .c-table th{font-family:'Times New Roman',serif;font-weight:600;letter-spacing:.5px}
+.cert .c-table .c-th-l{width:24%;font-size:7.5pt}
+.cert .c-table td{font-size:10.5pt;font-weight:500;height:8mm}
+/* Pie: QR, sello y firmas */
+.cert .c-foot{display:flex;align-items:flex-end;justify-content:space-between;gap:4mm;margin-top:1mm}
+.cert .c-qrbox{display:flex;flex-direction:column;align-items:center;flex:none}
+.cert .c-code{font:700 7.5pt monospace;letter-spacing:1px;margin-top:.8mm}
+.cert .c-seal-wrap{flex:none}
+.cert .c-seal{width:26mm;height:26mm;transform:rotate(-8deg)}
+.cert .c-sigs{flex:1;display:flex;justify-content:space-around;gap:6mm}
+.cert .c-sig{text-align:center;min-width:42mm;max-width:62mm;flex:1}
+.cert .c-sig img{height:13mm;max-width:100%;object-fit:contain;display:block;margin:0 auto -2mm}
+.cert .c-sig-space{height:12mm}
+.cert .c-sig-line{border-top:1px solid #111;margin:0 2mm}
+.cert .c-sig-name{font:700 9pt Inter,Arial;margin-top:.8mm;text-transform:uppercase}
+.cert .c-sig-cargo{font:500 8.3pt Inter,Arial;color:#374151}
+.cert .c-brand{font:400 5.8pt Inter,Arial;color:#9ca3af;text-align:center;margin-top:1.5mm;letter-spacing:.2px}
+.cert .blank{border-bottom:1px solid #444;display:inline-block}
+/* Carta / constancia */
+.cert.carta .c-title{font-size:21pt}
+.cert .carta-body{flex:1;font-size:12.3pt;line-height:1.75;text-align:justify;margin:6mm 4mm 2mm;display:flex;flex-direction:column;justify-content:center}
+.cert .carta-body p{margin:0 0 4mm}
+.cert .c-bigname{text-align:center;font-family:'Great Vibes',cursive;font-size:30pt;color:var(--c1);margin:1mm 0 4mm;line-height:1.2}
+.cert .c-place{text-align:right;font-style:italic;font-size:11.5pt;margin:2mm 4mm 2mm}
+/* Diploma horizontal */
+.cert.diploma .c-inner{padding:6mm 14mm 4mm;text-align:center}
+.cert.diploma .d-top .c-logo{width:22mm;height:22mm}
+.cert .c-serial.d{position:absolute;top:2mm;right:4mm}
+.cert .c-title.d{font-size:40pt;letter-spacing:6px;margin-top:2mm;color:var(--c1)}
+.cert.diploma .c-subtitle{font-size:13pt;margin-top:1mm}
+.cert .c-name{font-family:'Great Vibes',cursive;font-size:42pt;color:var(--c2);line-height:1.15;margin:2mm auto 0;padding:0 10mm 1mm;border-bottom:1.5px solid color-mix(in srgb,var(--c2) 60%,#fff);display:inline-block;min-width:55%;align-self:center}
+.cert .c-y{font-style:italic;font-size:13pt;margin:1mm 0}
+.cert .d-body{flex:1;font-size:13pt;line-height:1.55;margin:3mm 8mm 0;display:flex;flex-direction:column;justify-content:center}
+.cert .d-body p{margin:0 0 2mm}
+.cert .c-verse{font-style:italic;font-size:10.5pt;color:#4b5563;margin:1mm 20mm 0}
+.cert.diploma .c-place{text-align:center;margin:3mm 0 1mm}
+.cert.diploma .c-foot{align-items:flex-end}
+.cert.diploma .c-qrbox svg{width:18mm!important;height:18mm!important}
+
+/* v1.2.0 · ejemplar y leyenda legal */
+.cert .c-ej{font-style:normal;font-weight:800;font-size:8.5pt;letter-spacing:.12em;color:#fff;background:var(--c1,#1e3a8a);padding:1px 7px;border-radius:3px;margin-right:8px}
+.cert .c-legal{text-align:center;font-size:6.8pt;color:#6b7280;font-style:italic;margin-top:1.5mm}
