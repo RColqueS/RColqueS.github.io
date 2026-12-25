@@ -1,4 +1,4 @@
-/* VeriKlesia — Estilos de certificados (pantalla e impresión) · © RC SOFTWARE */
+/* VeriKlesia — Estilos de certificados (pantalla e impresión) · © Ekkonex RC */
 .cert{position:relative;background:#fff;color:#1f2937;box-sizing:border-box;overflow:hidden;font-family:var(--cf);-webkit-print-color-adjust:exact;print-color-adjust:exact}
 .cert *{box-sizing:border-box}
 .cert .c-frame{position:absolute;inset:7mm;display:flex}
