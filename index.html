@@ -3,16 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ekkonex RC: programas para iglesias</title>
-<meta name="description" content="Ekkonex RC crea programas para las iglesias evangélicas. Conozca VeriKlesia, el sistema para emitir y verificar certificados.">
-<meta name="theme-color" content="#063c3f">
+<title>Ekkonex RC: software para iglesias</title>
+<meta name="description" content="Ekkonex RC crea software para las iglesias evangélicas. Conozca VeriKlesia, el sistema para emitir y verificar certificados.">
+<meta name="theme-color" content="#0f1a2e">
 <link rel="canonical" href="https://rcolques.github.io/">
 <meta property="og:type" content="website"><meta property="og:url" content="https://rcolques.github.io/">
-<meta property="og:title" content="Ekkonex RC: programas para iglesias">
+<meta property="og:title" content="Ekkonex RC: software para iglesias">
 <meta property="og:description" content="Conozca VeriKlesia, el sistema para emitir y verificar los certificados de su iglesia.">
-<meta property="og:image" content="https://rcolques.github.io/img/ekkonex-og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image" content="https://rcolques.github.io/img/ekkonex-og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:locale" content="es_BO"><meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="img/ekkonex.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="any"><link rel="icon" href="img/favicon-192.png" type="image/png" sizes="192x192"><link rel="apple-touch-icon" href="img/favicon-180.png">
+<link rel="preload" href="fonts/poppins-700.woff2" as="font" type="font/woff2" crossorigin>
 <script>
 // Antes esta portada era la de VeriKlesia: los enlaces con # que ya se compartieron siguen llegando a su lugar
 if (/^#(asistente.*|prueba|funciones|seguridad|descargar|empezar|novedades|precios|preguntas)$/.test(location.hash)) location.replace('veriklesia/index.html' + location.search + location.hash);
@@ -21,51 +22,39 @@ if (/^#(asistente.*|prueba|funciones|seguridad|descargar|empezar|novedades|preci
 </head>
 <body>
 <a class="salto" href="#contenido">Ir al contenido</a>
-<header class="cab"><div class="ancho"><a class="marca" href="index.html"><img src="img/ekkonex.svg" alt="" width="40" height="40">Ekkonex RC</a>
+<header class="cab"><div class="ancho"><a class="logo" href="index.html"><img src="img/logo.svg" alt="Ekkonex RC" width="212" height="34"></a>
 <nav aria-label="Principal"><a href="#sistemas">Sistemas</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav></div></header>
 <main id="contenido">
-<section class="portada"><div class="ancho"><div class="txt">
-<h1>Programas hechos para el trabajo de la iglesia</h1>
-<p>Ekkonex RC crea sistemas para las iglesias evangélicas. El primero es VeriKlesia, que emite sus certificados de bautismo, matrimonio, membresía y más.</p>
-<div class="fila"><a class="bt si" href="veriklesia/descargar.html">Descargar VeriKlesia gratis</a><a class="bt no" href="veriklesia/index.html">Conocer VeriKlesia</a></div>
-<p class="ver">¿Tiene un certificado en la mano? <a href="veriklesia/verificar.html">Verifíquelo aquí</a></p>
-</div>
-<svg class="vitral" viewBox="0 0 560 560" role="img" aria-label="Vitral de una iglesia: en su panel central está un certificado de VeriKlesia">
-<defs><clipPath id="arco"><path d="M40 560V270C40 130 145 30 280 30s240 100 240 240v290z"/></clipPath></defs>
-<path d="M22 560V270C22 118 136 12 280 12s258 106 258 258v290z" fill="#042a2d"/>
-<g clip-path="url(#arco)" stroke="#042a2d" stroke-width="9" stroke-linejoin="round">
-<path d="M280 280 280-20-60-20-20 150z" fill="#f2b23a"/><path d="M280 280 280-20 620-20 580 150z" fill="#8fd0dc"/>
-<path d="M280 280-20 150-20 330z" fill="#f0603f"/><path d="M280 280 580 150 580 330z" fill="#f6c96f"/>
-<path d="M280 280 90-20-20 60z" fill="#e88f2e"/><path d="M280 280 470-20 580 60z" fill="#5fb0c0"/>
-<path d="M0 330 280 280v140L0 450z" fill="#5fb0c0"/><path d="M560 330 280 280v140l280 30z" fill="#f0603f"/>
-<path d="M0 450 280 420v150H0z" fill="#f6c96f"/><path d="M560 450 280 420v150h280z" fill="#8fd0dc"/>
-<path d="M0 510 90 440 160 570H0z" fill="#d44a2b"/><path d="M560 510 470 440 400 570h160z" fill="#e88f2e"/>
-</g>
-<path d="M160 560V262c0-70 52-122 120-122s120 52 120 122v298z" fill="#fbf3e4" stroke="#042a2d" stroke-width="12"/>
-<image href="veriklesia/img/cert-bautismo.webp" x="184" y="226" width="192" height="249"/>
-<rect x="184" y="226" width="192" height="249" fill="none" stroke="#14245e" stroke-width="2"/>
-<path d="M280 160v44M264 176h32" stroke="#063c3f" stroke-width="7" stroke-linecap="round"/>
-<text x="280" y="520" text-anchor="middle" font-family="Archivo,Arial,sans-serif" font-weight="800" font-size="30" letter-spacing="-.8" fill="#14245e">VeriKlesia</text>
-</svg></div></section>
+<section class="portada"><svg class="flecha" viewBox="93.4 0 106.6 149.7" aria-hidden="true"><path fill="#ff4a1c" d="M168.245 149.693H200L125.153 74.847 200 0h-31.755L93.399 74.847z"/></svg>
+<div class="ancho"><div class="txt">
+<h1>Software que ordena el trabajo de su iglesia</h1>
+<p>Ekkonex RC crea sistemas para las iglesias evangélicas. Empiece con VeriKlesia: certificados de bautismo, matrimonio, membresía y más.</p>
+<div class="fila"><a class="bt" href="veriklesia/descargar.html">Descargar VeriKlesia gratis</a><a class="bt b" href="#sistemas">Ver los sistemas</a></div>
+<p class="ver">¿Tiene un certificado en la mano? <a href="veriklesia/verificar.html">Verifíquelo aquí</a></p></div>
+<div class="equipos"><img class="pc" src="veriklesia/img/pc-inicio.webp" alt="VeriKlesia en la computadora" width="1400" height="875"><img class="cel" src="veriklesia/img/cel-inicio.webp" alt="VeriKlesia en el celular" width="520" height="1125"></div></div></section>
 
 <section class="sis" id="sistemas"><div class="ancho"><h2>Nuestros sistemas</h2><p>Cada sistema tiene su propia página, con sus descargas, sus precios y su ayuda.</p>
-<!-- Un bloque por sistema. Cada uno vive en su propia carpeta: veriklesia/, y las que vengan. -->
-<article class="vk"><div class="tx"><div class="mv"><img src="veriklesia/img/icon.png" alt="" width="52" height="52"><span>Veri<b>Klesia</b></span></div>
+<!-- Una ficha por sistema. Cada uno vive en su propia carpeta: veriklesia/, y las que vengan. -->
+<article class="ficha"><div class="tx"><div class="mv"><img src="veriklesia/img/icon.png" alt="" width="54" height="54">VeriKlesia</div>
 <h3>Los certificados de su iglesia, listos en un minuto</h3><p>Con su logo, su sello, sus firmas y un código QR para comprobar que son auténticos.</p>
-<ul><li>Para computadora Windows y celular Android</li><li>También trabaja sin internet</li><li>15 certificados de prueba sin pagar</li></ul>
-<div class="fila"><a class="bt si" href="veriklesia/index.html">Ir a VeriKlesia</a><a class="bt no" href="veriklesia/precios.html">Ver precios</a></div></div>
-<div class="im"><img class="pc" src="veriklesia/img/pc-inicio.webp" alt="VeriKlesia en la computadora" width="1400" height="875"><img class="cel" src="veriklesia/img/cel-inicio.webp" alt="VeriKlesia en el celular" width="520" height="1125"></div></article>
-<div class="mas"><div><h3>¿Qué otra tarea le quita tiempo en su iglesia?</h3><p>Queremos crear más sistemas. Cuéntenos qué necesita su congregación y lo tendremos en cuenta para el próximo.</p></div><a class="bt" href="https://wa.me/59167867860?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20Ekkonex%20RC.%20En%20mi%20iglesia%20necesitamos%20">Contar mi idea</a></div>
+<ul><li>Doce tipos de certificado, listos para usar</li><li>En computadora Windows y celular Android</li><li>También trabaja sin internet</li></ul>
+<div class="fila"><a class="bt" href="veriklesia/index.html">Conocer VeriKlesia</a><a class="bt n" href="veriklesia/precios.html">Ver precios</a></div></div>
+<div class="papeles"><img src="veriklesia/img/cert-membresia.webp" alt="" width="900" height="1171"><img src="veriklesia/img/cert-matrimonio.webp" alt="" width="900" height="1171"><img src="veriklesia/img/cert-bautismo.webp" alt="Certificados de muestra emitidos con VeriKlesia" width="900" height="1171"></div></article>
+<div class="idea"><div><h3>¿Qué otra tarea le quita tiempo en su iglesia?</h3><p>Queremos crear más sistemas. Cuéntenos qué necesita su congregación y lo tendremos en cuenta.</p></div><a class="bt" href="https://wa.me/59167867860?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20Ekkonex%20RC.%20En%20mi%20iglesia%20necesitamos%20">Contar mi idea</a></div>
 </div></section>
 
-<section class="quien" id="nosotros"><div class="ancho"><h2>Una empresa boliviana al servicio de las iglesias</h2>
-<dl><div><dt>Pensado para la secretaría de la iglesia</dt><dd>Hacemos programas para pastores y secretarios, no para expertos en computación.</dd></div>
-<div><dt>Primero lo prueba, después decide</dt><dd>VeriKlesia se descarga gratis y se prueba con los datos de su propia iglesia.</dd></div>
-<div><dt>Le atiende quien hace el programa</dt><dd>Escriba por WhatsApp y hable directamente con Ronald, su autor.</dd></div></dl></div></section>
+<section class="pasos"><div class="ancho"><h2>Primero lo prueba, después decide</h2>
+<ol><li><h3>Descárguelo gratis</h3><p>Instale VeriKlesia en su computadora o en su celular.</p></li>
+<li><h3>Pruébelo con su iglesia</h3><p>Ponga su logo y sus firmas, y emita hasta 15 certificados de prueba sin pagar.</p></li>
+<li><h3>Active su licencia</h3><p>Pídala por WhatsApp. Le enviamos los datos de pago y su código.</p></li></ol></div></section>
+
+<section class="nos" id="nosotros"><div class="ancho"><h2>Una empresa boliviana al servicio de las iglesias</h2>
+<div><p>Hacemos software para pastores y secretarios, no para expertos en computación.</p>
+<p>Cuando escribe por WhatsApp, le atiende directamente <b>Ronal A. Colque</b>, gerente general de Ekkonex RC y autor de VeriKlesia.</p></div></div></section>
 
 <section class="con" id="contacto"><div class="ancho"><div><h2>Hablemos de su iglesia</h2><p>Le ayudamos a elegir, instalar y empezar a usar su sistema.</p></div>
 <ul><li><a href="https://wa.me/59167867860?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20Ekkonex%20RC."><span>WhatsApp</span>+591 67867860</a></li><li><a href="mailto:rc.software.bo@gmail.com"><span>Correo</span>rc.software.bo@gmail.com</a></li><li><a href="https://www.facebook.com/veriklesia"><span>Facebook</span>VeriKlesia</a></li></ul></div></section>
 </main>
-<footer class="pie"><div class="ancho"><a class="marca" href="index.html"><img src="img/ekkonex.svg" alt="" width="32" height="32">Ekkonex RC</a><a href="veriklesia/index.html">VeriKlesia</a><a href="veriklesia/verificar.html">Verificar un certificado</a><a href="veriklesia/privacidad.html">Política de privacidad</a><span>© 2026 Ekkonex RC</span></div></footer>
+<footer class="pie"><div class="ancho"><a class="logo" href="index.html"><img src="img/logo-oscuro.svg" alt="Ekkonex RC" width="212" height="34"></a><a href="veriklesia/index.html">VeriKlesia</a><a href="veriklesia/verificar.html">Verificar un certificado</a><a href="veriklesia/privacidad.html">Política de privacidad</a><span class="fin">© 2026 Ekkonex RC. Software para iglesias.</span></div></footer>
 </body>
 </html>
