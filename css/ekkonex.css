@@ -1,0 +1,60 @@
+/* Ekkonex RC · estilo de la web matriz. Cada sistema tiene su propio estilo dentro de su carpeta. */
+@font-face{font-family:Archivo;src:url(../veriklesia/fonts/archivo.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Source Sans 3";src:url(../veriklesia/fonts/source-sans-3.woff2) format("woff2");font-weight:200 900;font-display:swap}
+:root{--petroleo:#063c3f;--hondo:#042a2d;--coral:#f0603f;--oro:#f2b23a;--cielo:#8fd0dc;--crema:#fbf3e4;--tinta:#10292b;--gris:#47605f;--t:Archivo,"Segoe UI",Arial,sans-serif;--c:"Source Sans 3","Segoe UI",Arial,sans-serif;--lado:clamp(18px,5vw,64px)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--tinta);font:18px/1.6 var(--c);overflow-x:clip}
+img,svg{max-width:100%;display:block}img{height:auto}
+h1,h2,h3{font-family:var(--t);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(36px,5vw,62px);font-weight:800}h2{font-size:clamp(29px,3.6vw,46px);font-weight:780}h3{font-size:22px}
+p{margin:0;text-wrap:pretty}a{color:inherit;text-underline-offset:4px}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px;border-radius:4px}
+.ancho{max-width:1200px;margin-inline:auto}
+.salto{position:absolute;left:-999px}.salto:focus{left:12px;top:12px;z-index:9;background:#fff;padding:10px 16px}
+.bt{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:10px 26px;border-radius:999px;font:700 17px/1.2 var(--t);text-decoration:none;border:2px solid transparent;text-align:center}
+.bt.si{background:var(--oro);color:var(--hondo)}.bt.si:hover{background:#ffc75c}
+.bt.no{border-color:currentColor}.bt.no:hover{background:rgba(255,255,255,.12)}
+.fila{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+
+.cab{background:var(--petroleo);color:#fff;padding:14px var(--lado);position:sticky;top:0;z-index:5}
+.cab .ancho{display:flex;flex-wrap:wrap;align-items:center;gap:6px 26px}
+.marca{display:flex;align-items:center;gap:12px;font:800 23px/1 var(--t);letter-spacing:-.02em;text-decoration:none;margin-right:auto}.marca img{width:40px;height:40px}
+.cab nav{display:flex;gap:4px;margin-inline:-10px}.cab nav a{font:650 16.5px var(--t);text-decoration:none;padding:12px 10px}.cab nav a:hover{text-decoration:underline;text-decoration-thickness:3px;text-decoration-color:var(--oro)}
+
+.portada{background:var(--petroleo);color:#fff;padding:clamp(20px,3vw,44px) var(--lado) 0;overflow:hidden}
+.portada .ancho{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,560px);gap:clamp(28px,5vw,72px);align-items:end}
+.portada .txt{align-self:center;padding-bottom:clamp(28px,5vw,72px)}
+.portada p{font-size:20px;color:#d5e8e6;margin-top:20px;max-width:46ch}
+.portada .ver{font-size:17px;margin-top:24px}.portada .ver a{font-weight:600;color:#fff}
+.vitral{width:100%}
+
+.sis{padding:clamp(56px,7vw,104px) var(--lado);background:var(--crema)}
+.sis h2+p{margin-top:14px;color:var(--gris);max-width:60ch;font-size:20px}
+.vk{margin-top:44px;background:#14245e;color:#dfe6ff;border-radius:18px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);overflow:hidden}
+.vk .tx{padding:clamp(28px,4vw,56px)}.vk .mv{display:flex;align-items:center;gap:12px;font:800 30px/1 var(--t);letter-spacing:-.03em;color:#fff}.vk .mv img{width:52px;height:52px;border-radius:11px}.vk .mv b{color:#fbbf24;font-weight:800}
+.vk h3{font-size:clamp(25px,2.6vw,34px);color:#fff;margin:26px 0 12px;line-height:1.14}
+.vk ul{list-style:none;padding:0;margin:22px 0 0}.vk li{padding:10px 0;border-top:1px solid rgba(255,255,255,.2)}
+.vk .bt.si{background:#fbbf24}
+.vk .im{position:relative;min-height:440px}.vk .im img{position:absolute;box-shadow:0 20px 50px rgba(3,8,38,.5)}
+.vk .pc{left:4%;top:14%;width:126%;max-width:none;border-radius:10px}.vk .cel{width:27%;right:7%;bottom:-9%;border:5px solid #0b1538;border-radius:20px}
+.mas{margin-top:22px;border:2px dashed #b59f74;border-radius:18px;padding:clamp(26px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,1.5fr) auto;gap:24px 48px;align-items:center}
+.mas h3{font-size:clamp(23px,2.4vw,30px);margin-bottom:8px}.mas p{color:var(--gris);max-width:58ch}.mas .bt{background:var(--petroleo);color:#fff}.mas .bt:hover{background:var(--hondo)}
+
+.quien{padding:clamp(56px,7vw,104px) var(--lado)}.quien .ancho{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,80px)}
+.quien dl{margin:0}.quien dl>div{padding:22px 0;border-top:2px solid var(--petroleo)}.quien dl>div+div{border-top:1px solid #c9d6d4}.quien dt{font:750 22px/1.25 var(--t)}.quien dd{margin:6px 0 0;color:var(--gris);max-width:58ch}
+
+.con{background:var(--coral);color:var(--hondo);padding:clamp(48px,6vw,88px) var(--lado)}
+.con .ancho{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px clamp(28px,5vw,80px);align-items:center}
+.con p{font-size:20px;margin-top:14px;max-width:44ch}.con ul{list-style:none;margin:0;padding:0}.con li{border-top:1px solid rgba(4,42,45,.4)}.con li a{display:block;padding:14px 0;font:700 clamp(17px,1.8vw,21px)/1.3 var(--t);text-decoration:none;overflow-wrap:anywhere}.con li a:hover{text-decoration:underline}.con li span{display:block;font:400 16px var(--c)}
+
+.pie{background:var(--hondo);color:#c4d9d7;padding:34px var(--lado);font-size:16.5px}.pie .ancho{display:flex;flex-wrap:wrap;gap:10px 28px;align-items:center}.pie .marca{color:#fff;font-size:20px}.pie .marca img{width:32px;height:32px}.pie a{padding:6px 0}
+
+.falta{background:var(--petroleo);color:#fff;min-height:72vh;display:grid;align-items:center;padding:48px var(--lado)}.falta .ancho{width:100%}.falta p{font-size:20px;margin-top:16px;max-width:52ch}
+
+@media(max-width:860px){
+.portada .ancho,.vk,.quien .ancho,.con .ancho,.mas{grid-template-columns:minmax(0,1fr)}
+.portada .txt{padding-bottom:0}.vitral{max-width:520px;margin-inline:auto}
+.vk .im{min-height:0;aspect-ratio:1/.82}.mas .bt{justify-self:start}}
+@media(max-width:560px){.cab{position:static}.marca{font-size:21px}.cab nav{flex-basis:100%}.cab nav a{padding:8px 10px}.portada .bt,.vk .bt{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
