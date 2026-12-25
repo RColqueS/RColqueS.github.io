@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://rcolques.github.io/sitemap.xml
+Sitemap: https://ekkonexrc.github.io/sitemap.xml
