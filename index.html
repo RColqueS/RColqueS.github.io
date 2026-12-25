@@ -23,7 +23,15 @@ if (/^#(asistente.*|prueba|funciones|seguridad|descargar|empezar|novedades|preci
 <body>
 <a class="salto" href="#contenido">Ir al contenido</a>
 <header class="cab"><div class="ancho"><a class="logo" href="index.html"><img src="img/logo.svg" alt="Ekkonex RC" width="212" height="34"></a>
-<nav aria-label="Principal"><a href="#sistemas">Sistemas</a><a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav></div></header>
+<nav aria-label="Principal">
+<!-- Un desplegable por sistema publicado, cada uno con su propio menú. Para agregar otro, copie este bloque. -->
+<details class="menu" name="sistema"><summary>VeriKlesia</summary><div class="panel"><div class="ancho">
+<a class="ir" href="veriklesia/index.html"><img src="veriklesia/img/icon.png" alt="" width="54" height="54"><span><b>VeriKlesia</b>Certificados para iglesias</span><i>Ir a su página</i></a>
+<div><strong>Conocer</strong><a href="veriklesia/funciones.html">Funciones</a><a href="veriklesia/certificados.html">Certificados</a><a href="veriklesia/iglesias.html">Para su iglesia</a><a href="veriklesia/seguridad.html">Seguridad</a><a href="veriklesia/video.html">Video</a></div>
+<div><strong>Obtener</strong><a href="veriklesia/descargar.html">Descargar gratis</a><a href="veriklesia/precios.html">Precios</a><a href="veriklesia/novedades.html">Novedades</a><a href="catalogo.pdf">Catálogo (PDF)</a></div>
+<div><strong>Ayuda</strong><a href="veriklesia/ayuda.html">Centro de ayuda</a><a href="veriklesia/ayuda-licencia.html">Activar la licencia</a><a href="veriklesia/preguntas.html">Preguntas frecuentes</a><a href="veriklesia/verificar.html">Verificar un certificado</a></div>
+</div></div></details>
+<a href="#nosotros">Nosotros</a><a href="#contacto">Contacto</a></nav></div></header>
 <main id="contenido">
 <section class="portada"><svg class="flecha" viewBox="93.4 0 106.6 149.7" aria-hidden="true"><path fill="#ff4a1c" d="M168.245 149.693H200L125.153 74.847 200 0h-31.755L93.399 74.847z"/></svg>
 <div class="ancho"><div class="txt">
@@ -56,5 +64,14 @@ if (/^#(asistente.*|prueba|funciones|seguridad|descargar|empezar|novedades|preci
 <ul><li><a href="https://wa.me/59167867860?text=Hola%2C%20vengo%20de%20la%20p%C3%A1gina%20de%20Ekkonex%20RC."><span>WhatsApp</span>+591 67867860</a></li><li><a href="mailto:rc.software.bo@gmail.com"><span>Correo</span>rc.software.bo@gmail.com</a></li><li><a href="https://www.facebook.com/veriklesia"><span>Facebook</span>VeriKlesia</a></li></ul></div></section>
 </main>
 <footer class="pie"><div class="ancho"><a class="logo" href="index.html"><img src="img/logo-oscuro.svg" alt="Ekkonex RC" width="212" height="34"></a><a href="veriklesia/index.html">VeriKlesia</a><a href="veriklesia/verificar.html">Verificar un certificado</a><a href="veriklesia/privacidad.html">Política de privacidad</a><span class="fin">© 2026 Ekkonex RC. Software para iglesias.</span></div></footer>
+<script>
+{
+  const menus = [...document.querySelectorAll('.menu')];
+  // Solo un sistema abierto a la vez, también en navegadores sin <details name>
+  menus.forEach(m => m.addEventListener('toggle', () => { if (m.open) menus.forEach(o => { if (o !== m) o.open = false; }); }));
+  document.addEventListener('click', e => menus.forEach(m => { if (!m.contains(e.target) || e.target.closest('.panel a')) m.open = false; }));
+  document.addEventListener('keydown', e => { const m = e.key === 'Escape' && menus.find(x => x.open); if (m) { m.open = false; m.querySelector('summary').focus(); } });
+}
+</script>
 </body>
 </html>
